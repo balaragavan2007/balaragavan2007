@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>Your Name / Username</h1>
+  <h1>Bala Ragavan</h1>
   <h3>B.Tech CCE Student | Embedded Systems | C Programming</h3>
 </div>
 
