@@ -1,46 +1,29 @@
-<div align="center">
-  <h1>Bala Ragavan</h1>
-  <h3>B.Tech CCE Student | Embedded Systems | C Programming</h3>
-</div>
+```yaml
+# $ cat ~/profile.yml
 
-<br />
+focus:
+  - Local & Edge AI inference (Intel NPU / iGPU)
+  - Open-source systems & developer tooling
+  - Local-first, privacy-focused desktop software
 
-### About Me
-I am a Computer & Communication Engineering student focused on low-level programming and hardware optimization. My current research involves running local AI models on Intel NPUs and optimizing embedded systems.
+stack:
+  languages: [C, C++, Python, Bash, ARM Assembly]
+  tools: [OpenVINO, CMake, WinUI 3, Git, Linux / WSL2]
 
-- **Current Focus:** Embedded Systems, VLSI, and OpenVINO
-- **Projects:** Local LLM deployment on consumer hardware
-- **Languages:** C, C++, Python
+status: Building local-first tools & contributing upstream
+```
 
-<br />
+### Selected Work
 
-### Network
-<div align="left">
-  <a href="https://www.linkedin.com/in/bala-ragavan-318253369/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/balaragavan2007">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  
-  <br />
-  
-  <a href="https://www.reddit.com/user/Spiritual-Ad-5916/">
-    <img src="https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white" />
-  </a>
-  <img src="https://img.shields.io/badge/Epic_Games-YOUR_DISPLAY_NAME-000000?style=for-the-badge&logo=epicgames&logoColor=white" />
-  <img src="https://img.shields.io/badge/EA_ID-YOUR_EA_ID-FF4747?style=for-the-badge&logo=electronicarts&logoColor=white" />
-</div>
+| Project | Stack | Description |
+| :--- | :--- | :--- |
+| [**XeBoostLM**](https://github.com/username/XeBoostLM) | `C++` `CMake` `OpenVINO` | Local LLM inference CLI and OpenAI-compatible server for Intel NPUs and iGPUs |
+| [**WinWell**](https://github.com/username/WinWell) | `WinUI 3` `Windows 11` | Privacy-focused, local-first digital wellbeing application |
+| [**optimum-intel**](https://github.com/huggingface/optimum-intel) | `Python` `OpenVINO` | Upstream contributions to OpenVINO model exporters |
 
-<br />
+---
 
-### Technologies
-<div align="left">
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
-  <img src="https://img.shields.io/badge/Intel-0071C5?style=for-the-badge&logo=intel&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/OpenVINO-5C59E6?style=for-the-badge&logo=intel&logoColor=white" />
-</div>
+`mail` [you@example.com](mailto:you@example.com) · `web` [yoursite.dev](https://yoursite.dev) · `linkedin` [/in/username](https://linkedin.com/in/username)
 
 <br />
 
