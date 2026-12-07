@@ -40,7 +40,7 @@ status: Building local-first tools & contributing upstream
 <br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-snake.svg" />
-  <img alt="Animated GitHub contribution graph" src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/balaragavan2007/balaragavan2007/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/balaragavan2007/balaragavan2007/output/github-snake.svg" />
+  <img alt="Animated GitHub contribution graph" src="https://raw.githubusercontent.com/balaragavan2007/balaragavan2007/output/github-snake-dark.svg" />
 </picture>
